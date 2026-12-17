@@ -18,7 +18,7 @@
 Исходный корпус:
 
 - q07 (single): 353-fz/art-5. Топ-5: 353-fz/art-6.2, 353-fz/art-14, 102-fz/art-31, 353-fz/art-6, 229-fz/art-101
-- q15 (single): 353-fz/art-5. Топ-5: 353-fz/art-14, 353-fz/art-6.2, 229-fz/art-101, 353-fz/art-11, 353-fz/art-10
+- q15 (single): 353-fz/art-5. Топ-5: 353-fz/art-6.2, 353-fz/art-14, 229-fz/art-101, 353-fz/art-11, 353-fz/art-10
 - q16 (single): 353-fz/art-7. Топ-5: 353-fz/art-11, 353-fz/art-13, 353-fz/art-6.2, 353-fz/art-17, 353-fz/art-10
 - q20 (two): 353-fz/art-5. Топ-5: 229-fz/art-101, 353-fz/art-7, 353-fz/art-13, 353-fz/art-6.2, 353-fz/art-6.1-1
 - q21 (two): 353-fz/art-5. Топ-5: 229-fz/art-101, 353-fz/art-11, 353-fz/art-14, 353-fz/art-10, 353-fz/art-6.2

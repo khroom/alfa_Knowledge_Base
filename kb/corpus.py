@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 # Хеш data/corpus.jsonl, на котором собраны вопросы. Другой текст — другой экзамен.
-SHA256 = "fca340372945f6e414cc05efd619a4f64deff985c67fd8d095cb72fa26eaa306"
+SHA256 = "b642695e392380630c9851b9205e286ed48a60863357cc4b6029ee5ecd7d2ff0"
 
 HEADING = re.compile(r"Статья\s+(\d+(?:\.\d+)?(?:-\d+)?)\.\s+[^\n]*\[править\]")
 BLOCK = {"p", "div", "li", "tr", "td", "th", "br", "h1", "h2", "h3", "h4", "h5", "h6"}
