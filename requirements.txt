@@ -1,0 +1,2 @@
+sentence-transformers==6.3.0
+numpy==2.2.6
